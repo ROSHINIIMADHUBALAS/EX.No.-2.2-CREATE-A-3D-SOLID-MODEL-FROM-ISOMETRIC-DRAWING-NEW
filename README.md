@@ -152,8 +152,8 @@ t the value.
 <img width="1036" height="737" alt="Screenshot 2026-12-05 230423" src="https://github.com/user-attachments/assets/625cbea8-fbd3-48ff-b152-76cf53163afc" />
 
 
+<img width="737" height="728" alt="Screenshot 2026-10-21 224529" src="https://github.com/user-attachments/assets/3441938f-8eb6-4c9a-9b32-23cc293b9054" />
 
-<img width="1150" height="792" alt="Screenshot 2026-10-21 224443" src="https://github.com/user-attachments/assets/407a63ba-e406-44a9-852b-2ab298a7d09f" />
 
 ROSHINII MADHUBALA S 
 26007010
