@@ -1,5 +1,5 @@
 # EX.No.-2.2 CREATE A 3D SOLID MODEL FROM ISOMETRIC DRAWING
-## Date :29/11/26
+## Date :19/10/26
 
 ## AIM: 
 
@@ -149,8 +149,9 @@ t the value.
 2. Generate the front, top, side, and isometric views.
 
 ## Output:
+<img width="1036" height="737" alt="Screenshot 2026-12-05 230423" src="https://github.com/user-attachments/assets/625cbea8-fbd3-48ff-b152-76cf53163afc" />
 
-<img width="737" height="728" alt="Screenshot 2026-10-21 224529" src="https://github.com/user-attachments/assets/7d2137fe-d5aa-4b8a-906b-87e1140f3c55" />
+
 
 <img width="1150" height="792" alt="Screenshot 2026-10-21 224443" src="https://github.com/user-attachments/assets/407a63ba-e406-44a9-852b-2ab298a7d09f" />
 
